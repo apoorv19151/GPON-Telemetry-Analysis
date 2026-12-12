@@ -1,0 +1,6 @@
+ont_metrics_data.csv
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
